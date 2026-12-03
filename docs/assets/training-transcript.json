@@ -1,0 +1,143 @@
+{
+  "origin": "Frozen v16 training episode. Geometry and visibility are source annotations.",
+  "record": "event::trace_v2_c521106acf872163c805de2a",
+  "imageCount": 26,
+  "questions": [
+    {
+      "question": "In Image 8, where is the center of the straight chair (Marker 1) relative to you? Give approximate forward/backward and left/right distances in meters.",
+      "answer": "2.0 m forward, 0.7 m right.",
+      "observed_images": 8,
+      "type": "M2",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0000",
+      "display_operation": "Object position"
+    },
+    {
+      "question": "At Image 12, where are you and which way are you facing relative to your viewpoint in Image 8? Give the net position in meters and the heading change.",
+      "answer": "Position: 0.7 m forward, 0.7 m right. Heading: 56.0° right of the reference heading.",
+      "observed_images": 12,
+      "type": "M1",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0001",
+      "display_operation": "Relative camera pose"
+    },
+    {
+      "question": "In Image 12, where is the center of the sliding door relative to you, and where is the center of the painting (Marker 2) relative to that landmark? Use your current forward and left directions for both offsets; give approximate distances in meters.",
+      "answer": "Landmark relative to you: 5.1 m forward, 2.5 m left. Painting marked 2 relative to landmark: 0.7 m forward, 6.2 m right.",
+      "observed_images": 12,
+      "type": "M3",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0002",
+      "display_operation": "Landmark-relative offsets"
+    },
+    {
+      "question": "In Image 12, where is the center of the straight chair (Marker 1) relative to you? Give approximate forward/backward and left/right distances in meters.",
+      "answer": "0.7 m forward, 1.1 m left.",
+      "observed_images": 12,
+      "type": "M2",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0003",
+      "display_operation": "Object position"
+    },
+    {
+      "question": "At Image 17, where are you and which way are you facing relative to your viewpoint in Image 12? Give the net position in meters and the heading change.",
+      "answer": "Position: 1.5 m forward. Heading: the reference heading.",
+      "observed_images": 17,
+      "type": "M1",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0004",
+      "display_operation": "Relative camera pose"
+    },
+    {
+      "question": "How do your position and heading change from Image 11 to Image 17?",
+      "answer": "Offset: 1.767 m forward, 0.000 m right; heading: 0.00° left.",
+      "observed_images": 17,
+      "type": "M1",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0005",
+      "display_operation": "Relative camera pose"
+    },
+    {
+      "question": "In Image 17, where is the center of the straight chair (Marker 1) relative to you, and where is the center of the painting (Marker 2) relative to the straight chair (Marker 1)? Use your current forward and left directions for all offsets; give approximate distances in meters.",
+      "answer": "Straight chair marked 1 relative to you: 0.8 m backward, 1.1 m left. Painting marked 2 relative to straight chair marked 1: 5.1 m forward, 4.8 m right.",
+      "observed_images": 17,
+      "type": "M3",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0006",
+      "display_operation": "Landmark-relative offsets"
+    },
+    {
+      "question": "At Image 20, where are you and which way are you facing relative to your viewpoint in Image 17? Give the net position in meters and the heading change.",
+      "answer": "Position: 0.3 m forward. Heading: 64.0° left of the reference heading.",
+      "observed_images": 20,
+      "type": "M1",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0007",
+      "display_operation": "Relative camera pose"
+    },
+    {
+      "question": "Find the sliding door seen in Image 12 again in Image 20. Give its visible bounding box as left, top, right, bottom pixel coordinates in the 1024 by 1024 image.",
+      "answer": "[528, 288, 939, 789]",
+      "observed_images": 20,
+      "type": "M2",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0008",
+      "display_operation": "Visual re-grounding"
+    },
+    {
+      "question": "In Image 20, where is the center of the sliding door relative to you, and where is the center of the painting (Marker 2) relative to that landmark? Use your current forward and left directions for both offsets; give approximate distances in meters.",
+      "answer": "Landmark relative to you: 3.7 m forward, 1.9 m right. Painting marked 2 relative to landmark: 5.2 m backward, 3.3 m right.",
+      "observed_images": 20,
+      "type": "M3",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0009",
+      "display_operation": "Landmark-relative offsets"
+    },
+    {
+      "question": "In Image 20, where is the center of the straight chair (Marker 1) relative to you? Give approximate forward/backward and left/right distances in meters.",
+      "answer": "0.6 m forward, 1.4 m left.",
+      "observed_images": 20,
+      "type": "M2",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0010",
+      "display_operation": "Object position"
+    },
+    {
+      "question": "Find the straight chair (Marker 1) again in Image 21. Give its visible bounding box as left, top, right, bottom pixel coordinates in the 1024 by 1024 image.",
+      "answer": "[0, 857, 272, 1024]",
+      "observed_images": 21,
+      "type": "M2",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0011",
+      "display_operation": "Visual re-grounding"
+    },
+    {
+      "question": "In Image 21, where is the center of the straight chair (Marker 1) relative to you, and where is the center of the painting (Marker 2) relative to the straight chair (Marker 1)? Use your current forward and left directions for all offsets; give approximate distances in meters.",
+      "answer": "Straight chair marked 1 relative to you: 1.2 m forward, 0.9 m left. Painting marked 2 relative to straight chair marked 1: 5.3 m backward, 4.5 m right.",
+      "observed_images": 21,
+      "type": "M3",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0012",
+      "display_operation": "Landmark-relative offsets"
+    },
+    {
+      "question": "At Image 25, where are you and which way are you facing relative to your viewpoint in Image 21? Give the net position in meters and the heading change.",
+      "answer": "Position: at the reference origin to displayed precision. Heading: 79.4° left of the reference heading.",
+      "observed_images": 25,
+      "type": "M1",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0013",
+      "display_operation": "Relative camera pose"
+    },
+    {
+      "question": "How do your position and heading change from Image 19 to Image 25?",
+      "answer": "Offset: 0.000 m forward, 0.000 m left; heading: 143.36° left.",
+      "observed_images": 25,
+      "type": "M1",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0014",
+      "display_operation": "Relative camera pose"
+    },
+    {
+      "question": "In Image 25, where is the center of the straight chair (Marker 1) relative to you, and where are the centers of the top cabinet (Marker 3) and the painting (Marker 2) relative to the straight chair (Marker 1)? Use your current forward and left directions for all offsets; give approximate distances in meters.",
+      "answer": "Straight chair marked 1 relative to you: 1.1 m forward, 1.0 m right. Top cabinet marked 3 relative to straight chair marked 1: 2.9 m forward, 3.4 m left. Painting marked 2 relative to straight chair marked 1: 5.4 m backward, 4.3 m left.",
+      "observed_images": 25,
+      "type": "M3",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0015",
+      "display_operation": "Multi-object composition"
+    },
+    {
+      "question": "If you were at the straight chair (Marker 1), facing the top cabinet (Marker 3), in which direction would the painting (Marker 2) be relative to you?\nChoices:\nA. right\nB. front\nC. back-right\nD. back\nE. left\nF. back-left\nG. front-right\nH. front-left\n\nAnswer with the option letter and its corresponding value.",
+      "answer": "E. left",
+      "observed_images": 26,
+      "type": "M3",
+      "qa_id": "v15::event::trace_v2_c521106acf872163c805de2a::qa_0016",
+      "display_operation": "Imagined viewpoint"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+#shared-models{display:flex;flex-wrap:wrap;gap:6px 24px;padding:10px 20px}
+#held-results[hidden],.tracking-settings[hidden]{display:none}
+#held-results>h3{font:400 24px var(--serif);margin:0 0 18px}
+.advanced summary,#cross-view summary{cursor:pointer;color:#465640;font-size:13px}
+.advanced>div{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.tracking-settings .tracking-family{margin-right:0}
+.advanced{margin-left:auto}
+#cross-view{justify-content:space-between}
+#cross-view details p{margin:8px 0;line-height:1.5}
+.plot-caption .reference-legend{border-top:1px solid var(--line);padding:8px 4px;gap:2px}
+.plot-caption .reference-legend li{font-size:12px}
